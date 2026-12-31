@@ -348,18 +348,7 @@ Visit the URL shown in your terminal (usually **http://localhost:5173**).
 
 ---
 
-## Team Q-Six
-
-| Name | Role |
-|---|---|
-| **Dhruv Chourey** (Team Lead) | Backend |
-| **Jayendra Vishwakarma** | Backend |
-| **Mahak Bansal** | Research & Backend |
-| **Shourya Malviya** | Design & Frontend |
-| **Ansh Zamde** | Research & Frontend |
-| **Krish Mishra** | Design & Frontend |
-
----
+ 
 
 ## References
 
